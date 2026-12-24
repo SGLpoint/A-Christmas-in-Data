@@ -18,4 +18,6 @@ Use **WASD** or the arrow keys to ride. Hold **Space** to lift the front wheel a
 
 The tree is an interactive 3D scene built with Three.js and Blender. Its charts use aggregated sales and returns from an Adventure Works Power BI report covering 130 products across six markets from January 2015 to June 2017.
 
+**Data Source: Microsoft AdventureWorks Sample Dataset. All data is fictional and used for demonstration purposes.**
+
 This repository contains the web release. Use a browser with WebGL 2 enabled. Progress and preferences are saved in your browser.
